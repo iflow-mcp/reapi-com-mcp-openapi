@@ -1,0 +1,34 @@
+[
+  {
+    "uri": {
+      "specId": "petstore",
+      "type": "specification",
+      "identifier": "petstore"
+    },
+    "operations": [
+      {
+        "path": "/pets",
+        "method": "get",
+        "operationId": "listPets"
+      },
+      {
+        "path": "/pets",
+        "method": "post",
+        "operationId": "createPet"
+      },
+      {
+        "path": "/pets/{petId}",
+        "method": "get",
+        "operationId": "getPetById"
+      }
+    ],
+    "schemas": [
+      {
+        "name": "Pet"
+      },
+      {
+        "name": "NewPet"
+      }
+    ]
+  }
+]
